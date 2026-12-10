@@ -56,10 +56,10 @@ program and remembered:
 
 #### Run
 ```shell
+cd /tmp
 curl -O https://raw.githubusercontent.com/pcpropalo/os-wrap/main/os-wrap.py
 chmod +x os-wrap.py
-sudo ./os-wrap.py                 # open the launcher
-sudo ./os-wrap.py <name> [args]   # run an isolated program by name
+sudo ./os-wrap.py
 ```
 Run it as root: it writes under /opt/Isolate and may change file ownership
 there.
